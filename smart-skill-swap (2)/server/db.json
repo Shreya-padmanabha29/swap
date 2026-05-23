@@ -1,0 +1,451 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Nagraj Admin",
+      "email": "admin@skillswap.com",
+      "password": "admin",
+      "profilePhoto": "https://api.dicebear.com/7.x/bottts/svg?seed=admin",
+      "role": "Admin",
+      "streak": 5,
+      "totalHours": 12,
+      "progressPercent": 100,
+      "xpPoints": 1500,
+      "skillsToTeach": ["All Topics"],
+      "skillsToLearn": []
+    },
+    {
+      "id": 2,
+      "name": "Alice Dev",
+      "email": "alice@skillswap.com",
+      "password": "password",
+      "profilePhoto": "https://api.dicebear.com/7.x/avataaars/svg?seed=Alice",
+      "role": "User",
+      "streak": 4,
+      "totalHours": 8,
+      "progressPercent": 45,
+      "xpPoints": 350,
+      "skillsToTeach": ["Python", "SQL & Databases"],
+      "skillsToLearn": ["C Programming", "Public Speaking"]
+    },
+    {
+      "id": 3,
+      "name": "Bob Coder",
+      "email": "bob@skillswap.com",
+      "password": "password",
+      "profilePhoto": "https://api.dicebear.com/7.x/avataaars/svg?seed=Bob",
+      "role": "User",
+      "streak": 12,
+      "totalHours": 18,
+      "progressPercent": 75,
+      "xpPoints": 880,
+      "skillsToTeach": ["C Programming", "Chess Tactics"],
+      "skillsToLearn": ["Python"]
+    },
+    {
+      "id": 4,
+      "name": "Charlie Design",
+      "email": "charlie@skillswap.com",
+      "password": "password",
+      "profilePhoto": "https://api.dicebear.com/7.x/avataaars/svg?seed=Charlie",
+      "role": "User",
+      "streak": 1,
+      "totalHours": 3,
+      "progressPercent": 20,
+      "xpPoints": 150,
+      "skillsToTeach": ["UI/UX Design (Figma)", "Public Speaking"],
+      "skillsToLearn": ["SQL & Databases", "Python"]
+    }
+  ],
+  "skills": [
+    {
+      "id": 1,
+      "name": "Python Development",
+      "category": "Development",
+      "difficulty": "Beginner",
+      "image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=400&h=250&fit=crop",
+      "progressPercent": 65,
+      "mentorRating": 4.9,
+      "duration": "12 Hours",
+      "lessonsCount": 6,
+      "description": "Master Python programming from scratch. Covers basic syntax, object-oriented programming, data structures, and practical scripting applications. Inspired by Byju's interactive curriculum.",
+      "roadmap": [
+        "1. Welcome & Environment Setup",
+        "2. Variables, Objects & Operators",
+        "3. Control Flow & Deep Induction Loops",
+        "4. Functions, Lambda & Modules",
+        "5. Object Oriented Classes with Attributes",
+        "6. Final Project: Peer-Matched Skill Exchange DB"
+      ],
+      "animationTutorial": "Interactive flowchart demonstrating class declaration, memory allocation in Python heap space.",
+      "mentorName": "Alice Dev",
+      "mentorId": 2,
+      "recommendedResources": [
+        "Python.org Official Tutorial & Reference",
+        "Automate the Boring Stuff with Python Textbook",
+        "Interactive Coding Exercises in Replit"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "C Programming",
+      "category": "Development",
+      "difficulty": "Beginner",
+      "image": "https://images.unsplash.com/photo-1627390491373-26a457c8ec17?q=80&w=400&h=250&fit=crop",
+      "progressPercent": 40,
+      "mentorRating": 4.8,
+      "duration": "15 Hours",
+      "lessonsCount": 5,
+      "description": "Understand pointers, structure allocations, calloc/malloc memory control, and compiler optimizations. Learn standard clean system development strategies.",
+      "roadmap": [
+        "1. Intro to Compiled C Binaries & GCC compilers",
+        "2. Headers, Main signatures & Preprocessors",
+        "3. Nested loops & Function stack frames",
+        "4. Demystifying Pointers: Ref & Deref symbols",
+        "5. Structs & Dynamic Memory Allocation (Malloc)"
+      ],
+      "animationTutorial": "Visual C Pointer address register visualizer (Step-by-step RAM visualization).",
+      "mentorName": "Bob Coder",
+      "mentorId": 3,
+      "recommendedResources": [
+        "The C Programming Language by Kernighan & Ritchie",
+        "Visualizing Call Stack Allocation Tool",
+        "Learn Pointers the Hard Way Labs"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "SQL & Databases",
+      "category": "Development",
+      "difficulty": "Intermediate",
+      "image": "https://images.unsplash.com/photo-1544383835-bda2bc66a55d?q=80&w=400&h=250&fit=crop",
+      "progressPercent": 85,
+      "mentorRating": 4.7,
+      "duration": "10 Hours",
+      "lessonsCount": 4,
+      "description": "Write advanced relational algebra, normalize schemas up to 3NF, write nested JOIN, stored procedures, ACID transactions, and lock structures.",
+      "roadmap": [
+        "1. Relational DDL & Integrity Constraints",
+        "2. SQL Queries, Joins & Subqueries in depth",
+        "3. Triggers & Auto-calculating aggregate fields",
+        "4. Transactions committing, rollback & locks"
+      ],
+      "animationTutorial": "Relational algebra Venn Join animation (Inner, Left, Right visualizers).",
+      "mentorName": "Alice Dev",
+      "mentorId": 2,
+      "recommendedResources": [
+        "High Performance MySQL Guide",
+        "Database System Concepts Textbook",
+        "Interactive DDL Schema Sandbox"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "UI/UX Design (Figma)",
+      "category": "Design",
+      "difficulty": "Intermediate",
+      "image": "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?q=80&w=400&h=250&fit=crop",
+      "progressPercent": 20,
+      "mentorRating": 4.9,
+      "duration": "8 Hours",
+      "lessonsCount": 5,
+      "description": "Build high-fidelity wireframes, design atomic component libraries, define responsive grids, and implement animated user experience flows in Figma.",
+      "roadmap": [
+        "1. Atomic Design principles",
+        "2. Auto layout & Padding variables",
+        "3. Shared component states & prototyping variables",
+        "4. Transition interactions & easing speeds"
+      ],
+      "animationTutorial": "Interactive Bezier Curve Anchor Point bezier easing animation.",
+      "mentorName": "Charlie Design",
+      "mentorId": 4,
+      "recommendedResources": [
+        "Figma Help Center Best Practices Documentation",
+        "Refactoring UI by Steve Schoger",
+        "Google UX Design Certificate Slides"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Public Speaking",
+      "category": "Communication",
+      "difficulty": "Intermediate",
+      "image": "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?q=80&w=400&h=250&fit=crop",
+      "progressPercent": 10,
+      "mentorRating": 4.6,
+      "duration": "6 Hours",
+      "lessonsCount": 3,
+      "description": "Learn public relations speaking, speech structures, body gesture semantics, voice pitch tuning, and conquering stage anxiety.",
+      "roadmap": [
+        "1. Structure of an impactful 3-minute pitch",
+        "2. Hooking target audiences in 15 seconds",
+        "3. Handling QA & Tough viva sessions successfully"
+      ],
+      "animationTutorial": "Virtual teleprompter presentation pacing speed meter animation.",
+      "mentorName": "Charlie Design",
+      "mentorId": 4,
+      "recommendedResources": [
+        "TED Talks: The Official Guide to Public Speaking",
+        "Toastmasters International Path Handbook",
+        "Speak with Confidence Masterclass Notes"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Chess Tactics",
+      "category": "Gaming",
+      "difficulty": "Intermediate",
+      "image": "https://images.unsplash.com/photo-1529699211952-734e80c4d42b?q=80&w=400&h=250&fit=crop",
+      "progressPercent": 0,
+      "mentorRating": 4.5,
+      "duration": "14 Hours",
+      "lessonsCount": 4,
+      "description": "Analyze master tactical combinations: forks, skewers, pins, overloaded defenders, and positional endgames. Perfect logic preparation.",
+      "roadmap": [
+        "1. Fork & PIN tactics in simple boards",
+        "2. Overload defenders & Clearance sacrifices",
+        "3. Rook endgame visual patterns",
+        "4. Live chess board simulation"
+      ],
+      "animationTutorial": "Interactive chess engine pathfinder animation showing depth of search.",
+      "mentorName": "Bob Coder",
+      "mentorId": 3,
+      "recommendedResources": [
+        "Bobby Fischer Teaches Chess Workbook",
+        "Lichess Tactical Puzzles Trainer",
+        "How to Reassess Your Chess by Jeremy Silman"
+      ]
+    }
+  ],
+  "matches": [
+    {
+      "id": 1,
+      "user_a_id": 2,
+      "user_a_name": "Alice Dev",
+      "user_b_id": 3,
+      "user_b_name": "Bob Coder",
+      "skill_teach": "Python",
+      "skill_learn": "C Programming",
+      "match_percentage": 100,
+      "compatibility_score": 95,
+      "availability": "Weekends & Evenings"
+    },
+    {
+      "id": 2,
+      "user_a_id": 2,
+      "user_a_name": "Alice Dev",
+      "user_b_id": 4,
+      "user_b_name": "Charlie Design",
+      "skill_teach": "SQL & Databases",
+      "skill_learn": "Public Speaking",
+      "match_percentage": 100,
+      "compatibility_score": 90,
+      "availability": "Weekdays"
+    }
+  ],
+  "sessions": [
+    {
+      "id": 1,
+      "match_id": 1,
+      "mentor_id": 3,
+      "mentor_name": "Bob Coder",
+      "learner_id": 2,
+      "learner_name": "Alice Dev",
+      "skill": "C Programming",
+      "date": "2026-05-25",
+      "start_time": "18:00",
+      "end_time": "19:00",
+      "duration": 60,
+      "status": "Pending"
+    },
+    {
+      "id": 2,
+      "match_id": 1,
+      "mentor_id": 2,
+      "mentor_name": "Alice Dev",
+      "learner_id": 3,
+      "learner_name": "Bob Coder",
+      "skill": "Python",
+      "date": "2026-05-20",
+      "start_time": "15:00",
+      "end_time": "16:30",
+      "duration": 90,
+      "status": "Completed"
+    }
+  ],
+  "feedback": [
+    {
+      "id": 1,
+      "session_id": 2,
+      "from_user_id": 3,
+      "from_user_name": "Bob Coder",
+      "to_user_id": 2,
+      "to_user_name": "Alice Dev",
+      "teaching_quality": 5,
+      "communication": 5,
+      "punctuality": 4,
+      "skill_knowledge": 5,
+      "comments": "Alice explained basic syntax beautifully using helpful flowcharts!",
+      "overall_rating": 4.8
+    }
+  ],
+  "videos": [
+    {
+      "id": 1,
+      "title": "Python Programming Basics in 10 Mins",
+      "skill": "Python",
+      "url": "https://www.youtube.com/embed/kqtD5eraDx8",
+      "duration": "10:15",
+      "thumbnail": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=300&h=200&fit=crop",
+      "views": 405,
+      "likes": 95
+    },
+    {
+      "id": 2,
+      "title": "C Pointers: Demystified & Animated",
+      "skill": "C Programming",
+      "url": "https://www.youtube.com/embed/zuegQmMdy8M",
+      "duration": "14:50",
+      "thumbnail": "https://images.unsplash.com/photo-1627390491373-26a457c8ec17?q=80&w=300&h=200&fit=crop",
+      "views": 250,
+      "likes": 55
+    },
+    {
+      "id": 3,
+      "title": "Learn Joins & Relational Algebra",
+      "skill": "SQL & Databases",
+      "url": "https://www.youtube.com/embed/9yeEl15MCgs",
+      "duration": "18:20",
+      "thumbnail": "https://images.unsplash.com/photo-1544383835-bda2bc66a55d?q=80&w=300&h=200&fit=crop",
+      "views": 180,
+      "likes": 42
+    },
+    {
+      "id": 4,
+      "title": "Figma Variables & Advanced Components",
+      "skill": "UI/UX Design (Figma)",
+      "url": "https://www.youtube.com/embed/bL9KNoe8fIs",
+      "duration": "22:10",
+      "thumbnail": "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?q=80&w=300&h=200&fit=crop",
+      "views": 320,
+      "likes": 88
+    },
+    {
+      "id": 5,
+      "title": "How to Start a Presentation with Impact",
+      "skill": "Public Speaking",
+      "url": "https://www.youtube.com/embed/w82A1_57EPc",
+      "duration": "12:00",
+      "thumbnail": "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?q=80&w=300&h=200&fit=crop",
+      "views": 190,
+      "likes": 67
+    }
+  ],
+  "progress": [
+    {
+      "user_id": 2,
+      "video_id": 1,
+      "watch_time_sec": 605,
+      "completed": true,
+      "notes": "Learned variable binding, loops, and indentations.",
+      "rating": 5
+    },
+    {
+      "user_id": 3,
+      "video_id": 2,
+      "watch_time_sec": 450,
+      "completed": false,
+      "notes": "Pointers hold addresses. Address referencing with '&' and dereferencing with '*'.",
+      "rating": 4
+    }
+  ],
+  "messages": [
+    {
+      "id": 1,
+      "sender_id": 2,
+      "sender_name": "Alice Dev",
+      "receiver_id": 3,
+      "receiver_name": "Bob Coder",
+      "content": "Hey Bob! I saw that we matched in C and Python swaps. Can you help me learn about pointers?",
+      "timestamp": "2026-05-23T08:30:00Z"
+    },
+    {
+      "id": 2,
+      "sender_id": 3,
+      "sender_name": "Bob Coder",
+      "receiver_id": 2,
+      "receiver_name": "Alice Dev",
+      "content": "Absolutely, Alice! Pointers are so much fun when visualized. I'll make sure you understand them 100%. In return, could you help me build a small FastAPI backend?",
+      "timestamp": "2026-05-23T08:45:00Z"
+    },
+    {
+      "id": 3,
+      "sender_id": 2,
+      "sender_name": "Alice Dev",
+      "receiver_id": 3,
+      "receiver_name": "Bob Coder",
+      "content": "Deal! FastAPI is awesome. I just scheduled a session for Monday evening so we can meet via video slot.",
+      "timestamp": "2026-05-23T09:00:00Z"
+    }
+  ],
+  "achievements": [
+    {
+      "id": 1,
+      "title": "Swap Apprentice",
+      "description": "Register and configure your skills to swap.",
+      "badge_icon": "Sparkles",
+      "xp_reward": 50,
+      "unlocked_at": "2026-05-23T08:00:00Z"
+    },
+    {
+      "id": 2,
+      "title": "Active Learner",
+      "description": "Complete a video lesson of any course.",
+      "badge_icon": "BookOpen",
+      "xp_reward": 100,
+      "unlocked_at": "2026-05-23T08:15:00Z"
+    },
+    {
+      "id": 3,
+      "title": "Guru Status",
+      "description": "Complete a peer teaching session and get rated positive.",
+      "badge_icon": "Award",
+      "xp_reward": 250,
+      "unlocked_at": "2026-05-23T08:20:00Z"
+    },
+    {
+      "id": 4,
+      "title": "Streak Master",
+      "description": "Learn 5 days in a row.",
+      "badge_icon": "Flame",
+      "xp_reward": 150
+    },
+    {
+      "id": 5,
+      "title": "Review Champion",
+      "description": "Punctual, clear, and top rated mentor score.",
+      "badge_icon": "Star",
+      "xp_reward": 300
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "user_id": 2,
+      "title": "Intelligent Match Found! 🎉",
+      "message": "You and Bob Coder have a 100% matched skill setup! Swap Python and C Programming.",
+      "type": "match",
+      "read": false,
+      "timestamp": "2026-05-23T08:10:00Z"
+    },
+    {
+      "id": 2,
+      "user_id": 2,
+      "title": "Session Scheduled 📅",
+      "message": "Bob Coder requested a C Programming session on 2026-05-25.",
+      "type": "session",
+      "read": true,
+      "timestamp": "2026-05-23T08:35:00Z"
+    }
+  ]
+}

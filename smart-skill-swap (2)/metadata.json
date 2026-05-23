@@ -1,0 +1,6 @@
+{
+  "name": "Smart Skill Swap",
+  "description": "An interactive full-stack learning and skill exchange platform inspired by modern educational platforms. Features smart matching, video tutorials, session scheduling, gamified achievements, and a complete Developer Viva Playground with MySQL and Java Swing source code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
